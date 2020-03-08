@@ -70,6 +70,7 @@ The **visual** component tells gazebo/ROS how to render the parts of the robot o
 The **collision** component tells gazebo/ROS how big the "collisionbox" of the part should be, or where it should be checking for collisions. In many cases it's identical to the visual component, however, if the part is some is a complicated model, it would be better to just draw a box around it - otherwise, your simulations might take a long time than we want them to.
 
 The **inertial** component tells gazebo/ROS how hard this should be to move, and how much mass it should have. In the inertial component, we need to specify the mass (in kg) and the moments of inertia. For most common shapes good formulas for the moments of inertia can be found at this Wikipedia page - https://en.wikipedia.org/wiki/List_of_moments_of_inertia
+
 `<joint type="continuous" name="left_wheel_hinge">
     <origin xyz="0 0.15 0" rpy="0 0 0"/>
     <child link="left_wheel"/>
