@@ -1,2 +1,4 @@
-fig1_ros_turtle.jpg
+
+<img src="images/fig1_ros_turtle.jpg">
+
 Ever wondered how a robot works or how a robotic software is written ? What are the software tools required to build a robot? Well, this article attempts to answer all the questions. Robotics is a multidisciplinary field with a blend of software and hardware, in early days people did not have a standard software that would plugin into their hardware so, people had to reinvent the wheel again and again while building a new robotic software with little emphasis on open source software collaboration, moreover people writing the software had little knowledge on the hardware. These were the founding pillars of the Robot Operating System or “ROS” , its an open-source adaptable framework for programming robots. It is an accumulation of tools, libraries, and packages that are useful to realize any robotic application. This article will talk more about the Robot Operating System
